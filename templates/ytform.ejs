@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+	<meta charset="utf-8" />
+	<title>Add Video</title>
+</head>
+
+<body>
+	<h1>Add a Video!</h1>
+
+	<form action="/player" method="post" onsubmit="return confirm('Are you sure you want to add your video to the drive?')">
+		<fieldset>
+
+			<label><b>Name:</b> <input type="text" name="name"/></label>
+			<label><b>Video URL: </b><input type="url" name="url"></label><br><br>
+           
+
+           
+		</fieldset>
+
+		<br>
+		<input type="reset" />
+		<input type="submit" value="Submit Application"/>
+	</form>
+    <hr>
+    <a href="/">HOME</a>
+</body>
+
+</html>
